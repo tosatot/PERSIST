@@ -1,0 +1,196 @@
+# =============================================================================
+# PERSIST Framework - .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Python Artifacts
+# -----------------------------------------------------------------------------
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -----------------------------------------------------------------------------
+# Testing and Coverage
+# -----------------------------------------------------------------------------
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# -----------------------------------------------------------------------------
+# Jupyter and IPython
+# -----------------------------------------------------------------------------
+**/.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# -----------------------------------------------------------------------------
+# Virtual Environments
+# -----------------------------------------------------------------------------
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+__pypackages__/
+
+# -----------------------------------------------------------------------------
+# Type Checkers
+# -----------------------------------------------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# -----------------------------------------------------------------------------
+# Operating System Files
+# -----------------------------------------------------------------------------
+**/.DS_Store
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+
+# -----------------------------------------------------------------------------
+# IDE and Editor Files
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+.cursor/
+.claude/
+*.swp
+*.swo
+\#*\#
+.#*
+*.sublime-workspace
+
+# -----------------------------------------------------------------------------
+# Project: Data and Results (Regenerable)
+# -----------------------------------------------------------------------------
+# Raw model outputs
+results/
+model_outputs/
+prompts/
+responses/
+
+# Analysis outputs (regenerable from scripts)
+analyses/pre-processed/
+analyses/figures/
+analyses/data/
+analyses/logs/
+
+# Old/deprecated
+results_output_figs/
+old_fig/
+fig*/
+vLLM_old/
+
+# -----------------------------------------------------------------------------
+# Project: Development Files
+# -----------------------------------------------------------------------------
+# Debug and test scripts
+debug-scripts/
+test_*.py
+
+# Cluster job scripts
+runCC_*.sh
+runv_*.sh
+run_together.sh
+
+# Logs and outputs
+*.log
+*.err
+*.out
+*.pyr
+
+# Cached data
+*.pkl
+
+# Container images
+*.sif
+
+# MCP files
+mcp_*
+test_API_costs/
+
+# Vocabulary files
+gpt_oss_vocab/
+
+# -----------------------------------------------------------------------------
+# Security
+# -----------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.env
+*credentials*
+*secret*
+*apikey*
+*.pem
+*.key
+
+# -----------------------------------------------------------------------------
+# Large Files
+# -----------------------------------------------------------------------------
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+*.bin
+*.safetensors
+
+# -----------------------------------------------------------------------------
+# Miscellaneous
+# -----------------------------------------------------------------------------
+*.cursorignore
+*.tmp
+*.temp
+*.bak
+*.mo
+*.pot
+docs/_build/
+site/

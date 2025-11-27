@@ -1,0 +1,57 @@
+Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)
+
+Copyright (c) 2025 Tommaso Tosato, Saskia Helbling, Yorguin-Jose Mantilla-Ramos,
+Mahmood Hegazy, Alberto Tosato, David John Lemay, Irina Rish, Guillaume Dumas
+
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License.
+
+You are free to:
+
+  * Share — copy and redistribute the material in any medium or format
+  * Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+
+  * Attribution — You must give appropriate credit, provide a link to the license,
+    and indicate if changes were made. You may do so in any reasonable manner, but
+    not in any way that suggests the licensor endorses you or your use.
+
+  * NonCommercial — You may not use the material for commercial purposes.
+
+  * No additional restrictions — You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+Notices:
+
+  * You do not have to comply with the license for elements of the material in the
+    public domain or where your use is permitted by an applicable exception or
+    limitation.
+
+  * No warranties are given. The license may not give you all of the permissions
+    necessary for your intended use. For example, other rights such as publicity,
+    privacy, or moral rights may limit how you use the material.
+
+--------------------------------------------------------------------------------
+
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+--------------------------------------------------------------------------------
+
+CITATION REQUIREMENT:
+
+If you use this software in your research, please cite:
+
+@inproceedings{tosato2026persist,
+  title={Persistent Instability in LLM's Personality Measurements:
+         Effects of Scale, Reasoning, and Conversation History},
+  author={Tosato, Tommaso and Helbling, Saskia and Mantilla-Ramos, Yorguin-Jose
+          and Hegazy, Mahmood and Tosato, Alberto and Lemay, David John
+          and Rish, Irina and Dumas, Guillaume},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  year={2026}
+}
+
+--------------------------------------------------------------------------------
+
+For commercial licensing inquiries, please contact the authors.
